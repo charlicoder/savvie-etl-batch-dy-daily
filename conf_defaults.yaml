@@ -1,0 +1,5 @@
+sf_account: YPB10557.us-east-1
+sf_schema: PUBLIC
+sf_day: -1
+secret_key_name: snowflake/rsa_private/key
+secret_password_name: snowflake/rsa_private/password

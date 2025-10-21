@@ -1,0 +1,8 @@
+
+Ron Todo:
+  ☐ Replace the rsa keys with the new ones and remove from repo
+  ☐ Add the new rsa keys to the repo
+  ☐ Put expiry on logs
+
+Rashid ToDo:
+  ☐ Abstract connection details to a separate function

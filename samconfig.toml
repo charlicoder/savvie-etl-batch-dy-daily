@@ -1,0 +1,41 @@
+version = 0.1
+[default.deploy.parameters]
+stack_name = "etl-batch-dy-daily"
+resolve_s3 = true
+s3_prefix = "etl-batch-dy-daily"
+region = "us-east-1"
+profile = "savviedev"
+capabilities = "CAPABILITY_NAMED_IAM"
+parameter_overrides = "ParamEnvStage=\"develop\" ParamImage=\"983546928109.dkr.ecr.us-east-1.amazonaws.com/etl-batch-dy-daily:latest\" ParamDbName=\"DY_ETL_DEV\" ParamDbUser=\"apidev\" ParamStates=\"ON\" ParamWarehouse=\"DEV_WH\""
+image_repositories = []
+
+[develop.deploy.parameters]
+stack_name = "etl-batch-dy-daily"
+resolve_s3 = true
+s3_prefix = "etl-batch-dy-daily"
+region = "us-east-1"
+profile = "savviedev"
+capabilities = "CAPABILITY_NAMED_IAM"
+parameter_overrides = "ParamEnvStage=\"develop\" ParamImage=\"983546928109.dkr.ecr.us-east-1.amazonaws.com/etl-batch-dy-daily:latest\" ParamDbName=\"DY_ETL_DEV\" ParamDbUser=\"apidev\" ParamStates=\"ON\" ParamWarehouse=\"DEV_WH\""
+image_repositories = []
+
+[production.deploy.parameters]
+stack_name = "etl-batch-dy-daily"
+resolve_s3 = true
+s3_prefix = "etl-batch-dy-daily"
+region = "us-east-1"
+profile = "savvieprod"
+capabilities = "CAPABILITY_NAMED_IAM"
+parameter_overrides = "ParamEnvStage=\"production\" ParamImage=\"462644898121.dkr.ecr.us-east-1.amazonaws.com/etl-batch-dy-daily:latest\" ParamDbName=\"DY_ETL_PROD\" ParamDbUser=\"apiprod\" ParamStates=\"AB,BC,MB,NB,NL,NT,NS,NU,ON,PE,QC,SK,YT\" ParamWarehouse=\"PROD_WH\""
+confirm_changeset = true
+image_repositories = []
+
+[staging.deploy.parameters]
+stack_name = "etl-batch-dy-daily"
+resolve_s3 = true
+s3_prefix = "etl-batch-dy-daily"
+region = "us-east-1"
+profile = "savviestage"
+capabilities = "CAPABILITY_NAMED_IAM"
+parameter_overrides = "ParamEnvStage=\"staging\" ParamImage=\"207993557061.dkr.ecr.us-east-1.amazonaws.com/etl-batch-dy-daily:latest\" ParamDbName=\"DY_ETL_STAGE\" ParamDbUser=\"apiprod\" ParamStates=\"ON\" ParamWarehouse=\"PROD_WH\""
+image_repositories = []

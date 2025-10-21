@@ -1,0 +1,16 @@
+.venv
+.env
+.aws-sam
+.idea/
+
+.ipynb_checkpoints
+showpark.ipynb
+
+__pycache__/
+*.pyc
+
+tmp/
+
+scratch*
+
+.keys/

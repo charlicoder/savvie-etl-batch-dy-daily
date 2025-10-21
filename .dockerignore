@@ -1,0 +1,20 @@
+.venv
+.aws-sam
+.idea/
+log_time.txt
+.vscode/
+
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints
+showpark.ipynb
+
+docs/
+tmp/
+.keys/
+
+# Test files
+test_*.py
+process_*.py
+scratch*

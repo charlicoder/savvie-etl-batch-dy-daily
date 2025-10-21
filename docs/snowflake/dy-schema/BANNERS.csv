@@ -1,0 +1,4 @@
+name,type,kind,null?,default,primary key,unique key,check,expression,comment,policy name,privacy domain
+BANNER_ID,BINARY(8388608),COLUMN,N,,N,N,,,,,
+CHAIN,VARCHAR(16777216),COLUMN,N,,N,N,,,,,
+BANNER_NAME,VARCHAR(16777216),COLUMN,N,,N,N,,,,,

@@ -1,0 +1,8 @@
+[
+    {
+      "EventBusName": "etl-batch-service",
+      "Source": "etl-batch-dy-daily",
+      "DetailType": "message",
+      "Detail": "{\"message\":\"Hello World!\", \"day\":\"-7\"}"
+    }
+  ]
